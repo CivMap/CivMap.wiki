@@ -1,3 +1,9 @@
+- zoom/center on a nation, city, ...
+
+### Show/hide claims/markers per zoom level
+- zoomed out, you're interested in topography/borders, not single blocks
+- zoomed in, you want to see plots/roads
+
 ### Time slider
 - view old versions of the map, both blocks and claims
 - add multiple layers for different snapshots and change transparency
