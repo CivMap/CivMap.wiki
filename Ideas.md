@@ -1,4 +1,4 @@
-- zoom/center on a nation, city, ...
+- zoom/center on a nation, city, ..., [like this](https://clhenrick.github.io/React-Leaflet-demo/)
 
 ### Show/hide claims/markers per zoom level
 - zoomed out, you're interested in topography/borders, not single blocks
